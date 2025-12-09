@@ -1,0 +1,13 @@
+{% extends "base.html.twig" %}
+{% block contenido %}
+    <h1>Notas</h1>
+    <ul>
+        {% for i in notas %}
+        {% if i<5 %}
+        <li style="background-color: red">{{ i }}</li>
+        {% else %}
+        <li style="background-color: green">{{ i }}</li>
+        {% endif %}
+        {% endfor %}
+    </ul>
+{% endblock %}

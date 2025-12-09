@@ -1,0 +1,9 @@
+{% extends "base.html.twig" %}
+{% block contenido %}
+    <h1>Numeros Pares</h1>
+    <ul>
+        {% for i in pares %}
+        <li>{{ i }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
