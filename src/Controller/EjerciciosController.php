@@ -82,13 +82,17 @@ class EjerciciosController extends AbstractController
             "palabra" => $xxxx
         ]);
     }
-    /*
+
     #[Route("/ej11/")]
     public function ej11(): Response
     {
-
-        return $this->render("palabra.html.twig", [
-            "palabra" =>
+        $datos = [
+            ["nombre" => "cerveza", "precio_unidad" => "3", "unidades" => "3"],
+            ["nombre" => "agua", "precio_unidad" => "1", "unidades" => "1"],
+            ["nombre" => "pan", "precio_unidad" => "1.5", "unidades" => "4"]
+        ];
+        return $this->render("tienda.html.twig", [
+            "datos" => $datos
         ]);
-    }*/
+    }
 }

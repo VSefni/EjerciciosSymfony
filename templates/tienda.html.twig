@@ -1,0 +1,17 @@
+{% extends "base.html.twig" %}
+{% block contenido %}
+    <table border="1px">
+        <tr>
+            <td>Nombre</td>
+            <td>Precio Unidad</td>
+            <td>Unidades</td>
+        </tr>
+        {% for i in datos %}
+            <tr>
+                <td>{{ i.nombre }}</td>
+                <td>{{ i.precio_unidad }}</td>
+                <td>{{ i.unidades }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endblock %}
